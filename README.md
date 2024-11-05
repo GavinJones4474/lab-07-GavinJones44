@@ -40,7 +40,7 @@ This lab begins with two experiments in your jupyter notebook to help build some
 
 ## Jupyter Notebook – Running experiments
 
-Create a Jupyter notebook named <lastname>_lab07.  The notebook should have a title, your name, and an introduction. For you introduction, make sure to include information about analytical and numerical derivatives. You will be running the following experiments in the notebook.
+Create a Jupyter notebook named <lastname>_lab07.  The notebook should have a title and your name. You will be running the following experiments in the notebook.
 
 Each of the following steps should be performed in individual cells in your jupyter notebook.
 
@@ -61,8 +61,6 @@ Using the numerical method given above you are now going to estimate the derivat
 - h = 0.1
 - h = 1
 - h = 2
-
-To best visualize this, slice the approximated derivative vectors when making the scatter plot. 
  
 ## Experiment 2: 1-Dimensional Grid Search – Derivative Space
 
@@ -97,7 +95,7 @@ If you then calculate this gradient over the two dimensions ($\frac{\delta f}{\d
 - This method should return a vector. Give consideration for what each of the elements in the vector correspond to.
 - Perform a grid search on the model parameters like you did in lab06 experiment 2 (6 ≥ $\mu$ ≥ 5, 1.75 ≥ $\sigma$ ≥ 1), but this time you are searching over the derivatives (gradient) not the error. At the end of this step you should have 2 2-dimensional arrays, one for each of the model parameters. You should use a h / $\Delta$ value of 1e-5.
 - Generate heatmaps for each of the two derivative arrays you calculated.
-- Find the locations in the derivative arrays that equal zero. Hint: You may have to search for the values that are closest to zero. Double Hint: If you use argsort on a 2-dimensional array, you can use array.flat() with the resulting index.
+- Find the locations in the derivative arrays that equal zero. Hint: You may have to search for the values that are closest to zero. Double Hint: If you use argsort on a 2-dimensional array, you can use array.flat() with the resulting index. Protip of the day: You may find that the zero crossing is at different locations between the two heatmaps - for our purposes here define a heuristic for defining which location is correct.
 - Finally, use the cost_function.predict() method with the found parameter values and plot the dataset and model output.
 
  
@@ -114,7 +112,6 @@ If you then calculate this gradient over the two dimensions ($\frac{\delta f}{\d
 - That all of the tests pass
 - That you used Numpy functions as much as possible and avoided writing loops where possible
 - You avoided unnecessary calculations and memory copies where reasonable
-- An introduction (including your own statement of the problem/lab purpose) and a written summary of your results at the top of the notebook in Markdown. Make sure to put your name at the top of the notebook.
 - Plots of your data look reasonable.  Plots have labels for each axis.
 - Reasonable answers to the questions.
  
