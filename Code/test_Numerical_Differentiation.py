@@ -2,7 +2,7 @@ import unittest
 
 import numpy as np
 
-import Numerical_Differentiation
+import Numerical_Differentiation as Numerical_Differentiation
 
 class ParabolicCostFunction:
     def cost(self, params):
