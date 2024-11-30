@@ -31,23 +31,13 @@ class NumericalDifferentiation:
         This method will then return a gradient that has the same shape as params
         """
         params = np.array(params)
-        
-        # Initialize a list to store the gradient components
         grad = np.zeros_like(params)
         
-        # Loop through each dimension of the params (each element)
         for i in range(len(params)):
-            # Create a copy of params to modify for central difference
             params_plus = params.copy()
             params_minus = params.copy()
-            
-            # Increment the i-th parameter by delta for forward calculation
             params_plus[i] += self.delta
-            
-            # Decrement the i-th parameter by delta for backward calculation
             params_minus[i] -= self.delta
-            
-            # Calculate the partial derivative with respect to params[i]
             grad[i] = (cost_func.cost(params_plus) - cost_func.cost(params_minus)) / (2 * self.delta)
         
         return grad
